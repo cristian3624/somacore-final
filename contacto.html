@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contactate con SomaCore. Estamos listos para ayudarte a alcanzar tus objetivos de entrenamiento.">
+    <meta name="keywords" content="contacto, entrenador personal, consulta, SomaCore">
+    <meta name="author" content="SomaCore">
+    <title>SomaCore | Contacto</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <a href="index.html" class="navbar__logo">SomaCore</a>
+        <div class="navbar__hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <ul class="navbar__menu" id="menu">
+            <li><a href="index.html" class="navbar__link">Inicio</a></li>
+            <li><a href="entrenador.html" class="navbar__link">Entrenador</a></li>
+            <li><a href="planes.html" class="navbar__link">Planes</a></li>
+            <li><a href="testimonios.html" class="navbar__link">Testimonios</a></li>
+            <li><a href="contacto.html" class="navbar__link active">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO SECUNDARIO -->
+    <section style="padding: 10rem 2rem 4rem; text-align: center; background-color: #0a0a0a;">
+        <h1 class="section-title">Hablemos de tus <span style="color: #c9a84c;">objetivos</span></h1>
+        <p class="section-subtitle">Completá el formulario y te respondemos en menos de 24hs</p>
+    </section>
+
+    <!-- CONTACTO -->
+    <section style="padding: 4rem 2rem; background-color: #111;">
+        <div class="container">
+            <div class="row g-5 align-items-start">
+
+                <!-- FORMULARIO -->
+                <div class="col-md-7">
+                    <form class="form" id="contactForm">
+                        <div class="form__group">
+                            <label class="form__label">Nombre completo</label>
+                            <input type="text" class="form__input" placeholder="Tu nombre" required>
+                        </div>
+                        <div class="form__group">
+                            <label class="form__label">Email</label>
+                            <input type="email" class="form__input" placeholder="tu@email.com" required>
+                        </div>
+                        <div class="form__group">
+                            <label class="form__label">Teléfono</label>
+                            <input type="tel" class="form__input" placeholder="+54 9 11 0000-0000">
+                        </div>
+                        <div class="form__group">
+                            <label class="form__label">Plan de interés</label>
+                            <select class="form__input">
+                                <option value="">Seleccioná un plan</option>
+                                <option value="basico">Plan Básico</option>
+                                <option value="pro">Plan Pro</option>
+                                <option value="elite">Plan Elite</option>
+                            </select>
+                        </div>
+                        <div class="form__group">
+                            <label class="form__label">Mensaje</label>
+                            <textarea class="form__textarea" placeholder="Contanos tus objetivos y consultas..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary btn-lg" style="width: 100%;">Enviar mensaje</button>
+                    </form>
+                </div>
+
+                <!-- INFO -->
+                <div class="col-md-5">
+                    <div style="padding: 2rem; background: #0a0a0a; border-radius: 16px; border: 1px solid #222;">
+                        <h3 style="color: #c9a84c; margin-bottom: 2rem;">Información de contacto</h3>
+                        <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                            <div style="display: flex; align-items: center; gap: 1rem;">
+                                <div style="font-size: 1.5rem;">📧</div>
+                                <div>
+                                    <div style="color: #fff; font-weight: 600;">Email</div>
+                                    <div style="color: #aaa;">info@somacore.com</div>
+                                </div>
+                            </div>
+                            <div style="display: flex; align-items: center; gap: 1rem;">
+                                <div style="font-size: 1.5rem;">📱</div>
+                                <div>
+                                    <div style="color: #fff; font-weight: 600;">WhatsApp</div>
+                                    <div style="color: #aaa;">+54 9 11 0000-0000</div>
+                                </div>
+                            </div>
+                            <div style="display: flex; align-items: center; gap: 1rem;">
+                                <div style="font-size: 1.5rem;">📍</div>
+                                <div>
+                                    <div style="color: #fff; font-weight: 600;">Ubicación</div>
+                                    <div style="color: #aaa;">Buenos Aires, Argentina</div>
+                                </div>
+                            </div>
+                            <div style="display: flex; align-items: center; gap: 1rem;">
+                                <div style="font-size: 1.5rem;">🕐</div>
+                                <div>
+                                    <div style="color: #fff; font-weight: 600;">Horarios</div>
+                                    <div style="color: #aaa;">Lun a Vie: 7:00 - 21:00</div>
+                                    <div style="color: #aaa;">Sáb: 8:00 - 14:00</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer__grid">
+            <div>
+                <div class="footer__logo">SomaCore</div>
+                <p class="footer__text">Transformamos cuerpos y mentes a través del entrenamiento inteligente.</p>
+            </div>
+            <div>
+                <div class="footer__title">Páginas</div>
+                <ul class="footer__links">
+                    <li><a href="index.html" class="footer__link">Inicio</a></li>
+                    <li><a href="entrenador.html" class="footer__link">Entrenador</a></li>
+                    <li><a href="planes.html" class="footer__link">Planes</a></li>
+                    <li><a href="testimonios.html" class="footer__link">Testimonios</a></li>
+                    <li><a href="contacto.html" class="footer__link">Contacto</a></li>
+                </ul>
+            </div>
+            <div>
+                <div class="footer__title">Contacto</div>
+                <p class="footer__text">📧 info@somacore.com</p>
+                <p class="footer__text">📱 +54 9 11 0000-0000</p>
+                <p class="footer__text">📍 Buenos Aires, Argentina</p>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <p>&copy; 2026 SomaCore. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const menu = document.getElementById('menu');
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            menu.classList.toggle('active');
+        });
+
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('¡Mensaje enviado! Te respondemos en menos de 24hs.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SomaCore - Entrenamiento personalizado para transformar tu cuerpo y mente. Planes de fitness adaptados a tus objetivos.">
+    <meta name="keywords" content="entrenamiento personal, fitness, gym, planes de entrenamiento, SomaCore">
+    <meta name="author" content="SomaCore">
+    <meta property="og:title" content="SomaCore - Entrenamiento Personal">
+    <meta property="og:description" content="Transformá tu cuerpo con planes de entrenamiento personalizados.">
+    <meta property="og:type" content="website">
+    <title>SomaCore | Entrenamiento Personal</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <a href="index.html" class="navbar__logo">SomaCore</a>
+        <div class="navbar__hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <ul class="navbar__menu" id="menu">
+            <li><a href="index.html" class="navbar__link active">Inicio</a></li>
+            <li><a href="entrenador.html" class="navbar__link">Entrenador</a></li>
+            <li><a href="planes.html" class="navbar__link">Planes</a></li>
+            <li><a href="testimonios.html" class="navbar__link">Testimonios</a></li>
+            <li><a href="contacto.html" class="navbar__link">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero__content">
+            <h1 class="hero__title">Transformá tu <span>cuerpo</span></h1>
+            <p class="hero__subtitle">Entrenamiento personalizado para alcanzar tus objetivos reales. Sin excusas, con resultados.</p>
+            <div class="hero__btns">
+                <a href="planes.html" class="btn-primary btn-lg">Ver Planes</a>
+                <a href="contacto.html" class="btn-secondary btn-lg">Contactanos</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section class="section" style="padding: 6rem 2rem;">
+        <h2 class="section-title">Nuestros <span>Servicios</span></h2>
+        <p class="section-subtitle">Todo lo que necesitás para alcanzar tu mejor versión</p>
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card__title">💪 Entrenamiento Personal</div>
+                        <p class="card__text">Sesiones 1 a 1 adaptadas a tu nivel y objetivos. Seguimiento constante y ajuste de rutinas.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card__title">🥗 Nutrición Deportiva</div>
+                        <p class="card__text">Planes alimentarios diseñados para potenciar tu rendimiento y acelerar tus resultados.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card__title">📱 Entrenamiento Online</div>
+                        <p class="card__text">Entrenate desde donde quieras con rutinas personalizadas y videollamadas semanales.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer__grid">
+            <div>
+                <div class="footer__logo">SomaCore</div>
+                <p class="footer__text">Transformamos cuerpos y mentes a través del entrenamiento inteligente.</p>
+            </div>
+            <div>
+                <div class="footer__title">Páginas</div>
+                <ul class="footer__links">
+                    <li><a href="index.html" class="footer__link">Inicio</a></li>
+                    <li><a href="entrenador.html" class="footer__link">Entrenador</a></li>
+                    <li><a href="planes.html" class="footer__link">Planes</a></li>
+                    <li><a href="testimonios.html" class="footer__link">Testimonios</a></li>
+                    <li><a href="contacto.html" class="footer__link">Contacto</a></li>
+                </ul>
+            </div>
+            <div>
+                <div class="footer__title">Contacto</div>
+                <p class="footer__text">📧 info@somacore.com</p>
+                <p class="footer__text">📱 +54 9 11 0000-0000</p>
+                <p class="footer__text">📍 Buenos Aires, Argentina</p>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <p>&copy; 2026 SomaCore. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const menu = document.getElementById('menu');
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            menu.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

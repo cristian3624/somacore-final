@@ -1,0 +1,50 @@
+@use '../abstracts/variables' as *;
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-sm;
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+
+    &__group {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    &__label {
+        color: $color-text-muted;
+        font-size: 0.9rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    &__input,
+    &__textarea {
+        background-color: $color-bg-secondary;
+        border: 1px solid #333;
+        border-radius: $border-radius;
+        padding: 0.8rem 1rem;
+        color: $color-text;
+        font-family: $font-primary;
+        font-size: $font-size-base;
+        transition: $transition;
+        outline: none;
+
+        &:focus {
+            border-color: $color-primary;
+            box-shadow: 0 0 0 3px rgba($color-primary, 0.15);
+        }
+
+        &::placeholder {
+            color: #555;
+        }
+    }
+
+    &__textarea {
+        resize: vertical;
+        min-height: 150px;
+    }
+}

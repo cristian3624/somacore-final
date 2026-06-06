@@ -1,0 +1,83 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.hero {
+    min-height: 100vh;
+    background-color: $color-bg;
+    background-image: linear-gradient(
+        to bottom right,
+        rgba($color-bg, 0.95),
+        rgba($color-bg, 0.7)
+    );
+    background-size: cover;
+    background-position: center;
+    @include flex-center;
+    position: relative;
+    overflow: hidden;
+
+    &::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: radial-gradient(
+            ellipse at center,
+            rgba($color-primary, 0.08) 0%,
+            transparent 70%
+        );
+    }
+
+    &__content {
+        text-align: center;
+        z-index: 1;
+        padding: $spacing-md;
+        animation: fadeInUp 1s ease forwards;
+    }
+
+    &__title {
+        font-size: $font-size-xxl;
+        color: $color-text;
+        margin-bottom: $spacing-sm;
+
+        span {
+            color: $color-primary;
+        }
+
+        @include tablet {
+            font-size: 2.5rem;
+        }
+
+        @include mobile {
+            font-size: 2rem;
+        }
+    }
+
+    &__subtitle {
+        font-size: $font-size-lg;
+        color: $color-text-muted;
+        margin-bottom: $spacing-md;
+        max-width: 600px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    &__btns {
+        display: flex;
+        gap: $spacing-sm;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

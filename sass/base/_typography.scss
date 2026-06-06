@@ -1,0 +1,37 @@
+@use '../abstracts/variables' as *;
+h1, h2, h3, h4, h5, h6 {
+    font-family: $font-primary;
+    font-weight: 700;
+    line-height: 1.2;
+    color: $color-text;
+}
+
+h1 { font-size: $font-size-xxl; }
+h2 { font-size: $font-size-xl; }
+h3 { font-size: $font-size-lg; }
+
+p {
+    font-size: $font-size-base;
+    color: $color-text-muted;
+    line-height: 1.8;
+}
+
+.highlight {
+    color: $color-primary;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: $spacing-md;
+
+    span {
+        color: $color-primary;
+    }
+}
+
+.section-subtitle {
+    text-align: center;
+    color: $color-text-muted;
+    font-size: $font-size-lg;
+    margin-bottom: $spacing-lg;
+}

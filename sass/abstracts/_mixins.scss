@@ -1,0 +1,57 @@
+@use 'variables' as *;
+// Flexbox
+@mixin flex-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@mixin flex-between {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+// Responsive
+@mixin mobile {
+    @media (max-width: #{$bp-mobile}) {
+        @content;
+    }
+}
+
+@mixin tablet {
+    @media (max-width: #{$bp-tablet}) {
+        @content;
+    }
+}
+
+@mixin desktop {
+    @media (max-width: #{$bp-desktop}) {
+        @content;
+    }
+}
+
+// Botón base
+@mixin btn-base {
+    display: inline-block;
+    padding: 0.8rem 2rem;
+    border-radius: $border-radius;
+    font-family: $font-primary;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: $transition;
+    border: none;
+}
+
+// Sección base
+@mixin section-padding {
+    padding: $spacing-lg $spacing-md;
+}
+
+// Texto truncado
+@mixin truncate {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}

@@ -1,0 +1,31 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+.btn-primary {
+    @include btn-base;
+    background-color: $color-primary;
+    color: $color-bg;
+
+    &:hover {
+        background-color: $color-primary-dark;
+        transform: translateY(-2px);
+        box-shadow: 0 8px 20px rgba($color-primary, 0.3);
+    }
+}
+
+.btn-secondary {
+    @include btn-base;
+    background-color: transparent;
+    color: $color-primary;
+    border: 2px solid $color-primary;
+
+    &:hover {
+        background-color: $color-primary;
+        color: $color-bg;
+        transform: translateY(-2px);
+    }
+}
+
+.btn-lg {
+    padding: 1rem 2.5rem;
+    font-size: $font-size-lg;
+}

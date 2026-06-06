@@ -1,0 +1,71 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+.footer {
+    background-color: $color-bg-secondary;
+    padding: $spacing-lg $spacing-md $spacing-md;
+    border-top: 1px solid rgba($color-primary, 0.2);
+
+    &__grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: $spacing-md;
+        margin-bottom: $spacing-md;
+
+        @include tablet {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        @include mobile {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    &__logo {
+        font-size: $font-size-lg;
+        font-weight: 700;
+        color: $color-primary;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        margin-bottom: $spacing-sm;
+    }
+
+    &__text {
+        color: $color-text-muted;
+        font-size: 0.9rem;
+        line-height: 1.8;
+    }
+
+    &__title {
+        color: $color-text;
+        font-size: 1rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        margin-bottom: $spacing-sm;
+    }
+
+    &__links {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    &__link {
+        color: $color-text-muted;
+        font-size: 0.9rem;
+        transition: $transition;
+
+        &:hover {
+            color: $color-primary;
+            padding-left: 5px;
+        }
+    }
+
+    &__bottom {
+        border-top: 1px solid #222;
+        padding-top: $spacing-sm;
+        text-align: center;
+        color: $color-text-muted;
+        font-size: 0.85rem;
+    }
+}
